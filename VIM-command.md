@@ -9,3 +9,8 @@ finally Press q.
 
 and wherever that recording action is required you can use it.
   
+**2. How to use Vim editor as a terminal?**
+
+- first, open the file in which file you want to edit something.
+- then type esc then type **:term** then the editor goes to terminal mode after typing whatever you want to do in the terminal.
+- You want to exit from the editor type `ctrl+d` so it'll exit.
