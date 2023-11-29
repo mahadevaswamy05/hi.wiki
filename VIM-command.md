@@ -15,5 +15,8 @@ and wherever that recording action is required you can use it.
 - then type esc then type **:term** then the editor goes to terminal mode after typing whatever you want to do in the terminal.
 - You want to exit from the editor type `ctrl+d` so it'll exit.
 
-**3. How can we do this using line number in the vim/gvim editor copying the codes?**
+**3. How can we copy using line number in the vim/gvim editor?**
+
+- Go to the first command line and type`:30, 50 y` for the line from where you to copy and type that line number and type y for copying.
+- where you to paste use `p` to paste.
 
