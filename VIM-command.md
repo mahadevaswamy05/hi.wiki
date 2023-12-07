@@ -23,7 +23,7 @@ and wherever that recording action is required you can use it.
 **4. How can we change the big letter to words to small letter in the vim/gvim editor**
 - Example `PACKET to packet`
 - first, go to virtual mode and select words then press `U`.
-- for small letter to big letter converts press 'u'
+- for small letter to big letter converts press `u`
   
 
 
