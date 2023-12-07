@@ -20,3 +20,11 @@ and wherever that recording action is required you can use it.
 - Go to the first command line and type`:30, 50 y` for the line from where you to copy and type that line number and type y for copying.
 - where you to paste use `p` to paste.
 
+**4. How can we change the big letter to words to small letter in the vim/gvim editor**
+- Example `PACKET to packet`
+- first, go to virtual mode and select words then press `U`.
+- for small letter to big letter converts press 'u'
+  
+
+
+
