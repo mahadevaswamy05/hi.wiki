@@ -26,5 +26,11 @@ and wherever that recording action is required you can use it.
 - for small letter to big letter converts press `u`
   
 
+**Global**
 
+**:h[elp]** keyword - open help for keyword  
+**:sav[eas]** file - save file as  
+**:clo[se]** - close current pane  
+**:ter[minal]** - open a terminal window  
+**K** - open the man page for word under the cursor  
 
