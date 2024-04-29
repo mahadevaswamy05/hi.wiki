@@ -25,7 +25,20 @@ and wherever that recording action is required you can use it.
 - first, go to virtual mode and select words then press `U`.
 - for small letter to big letter converts press `u`
   
+**5.How do we have to do a recording in the vim?**
 
+first thing open the file and press esc then press q+h (h means user-defined letter of macro) then whatever you want to do it then finally press the q to come out from the recording macro.
+
+Now use the case of that macro, just type wherever you want to use that macro there you type just @h ( h which is the macro holder) 
+
+**6.how to see the multiple copy content in vim**
+* using the register we can see the recent copy contents and old copied things. 
+ * So first open the register using the `:reg` in the command line
+ * then see which one you want to paste in the current file So use that number doubt quotes then p example "2p
+
+
+
+---
 **Global**
 
 **:h[elp]** keyword - open help for keyword  
