@@ -36,6 +36,9 @@ Now use the case of that macro, just type wherever you want to use that macro th
  * So first open the register using the `:reg` in the command line
  * then see which one you want to paste in the current file So use that number doubt quotes then p example "2p
 
+**7. How to go from one window to another window after splitting the windows basically switch between windows two are more windows.**
+* we can use the `CTRL-W` For all the directions If you want to go right side split file just press the `CTRL-W RIGHT` same thing for the left side   `CTRL-W LEFT` and downside `CTRL-W DOWN` and finally `CTRL-W UP`.
+
 
 
 ---
