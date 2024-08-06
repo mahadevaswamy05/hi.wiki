@@ -39,6 +39,8 @@ Now use the case of that macro, just type wherever you want to use that macro th
 **7. How to go from one window to another window after splitting the windows basically switch between windows two are more windows.**
 * we can use the `CTRL-W` For all the directions If you want to go right side split file just press the `CTRL-W RIGHT` same thing for the left side   `CTRL-W LEFT` and downside `CTRL-W DOWN` and finally `CTRL-W UP`.
 
+**8. What command do I use to count the files within a directory?  
+`ls | wc -l`
 
 
 ---
