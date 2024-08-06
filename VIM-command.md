@@ -40,7 +40,14 @@ Now use the case of that macro, just type wherever you want to use that macro th
 * we can use the `CTRL-W` For all the directions If you want to go right side split file just press the `CTRL-W RIGHT` same thing for the left side   `CTRL-W LEFT` and downside `CTRL-W DOWN` and finally `CTRL-W UP`.
 
 **8. What command do I use to count the files within a directory?  
-`ls | wc -l`
+`ls | wc -l`  
+For Counting the SV file just you can use the -> `ls *.sv | wc -l`  
+`ls -l | wc -l`  
+
+**9. How to find the files inside the Linux terminal**  
+First, you should go inside your directory then you want to search for a particular file use the below format to search the files.  
+`find . -name fileName`    
+example -> `find . -name Axi4LiteTestPkg.sv`      
 
 
 ---
