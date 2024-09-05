@@ -53,7 +53,13 @@ example -> `find . -name Axi4LiteTestPkg.sv`
 After you, any files then type the command line `w: fileName` in other words `sp w: fileName`   
 `w: fileName` save the file under a new name and continue editing the original.    
 
-**11. 
+**11. How to check the Questa sim tool or vcs tool version in the Linux terminals by using the command**  
+Just type `vsim -version`, and it will give the Which version of the Questa sim is installed on the terminals  
+For similarly VCS just type `which vcs` it will give the Synopsys tool version.   
+
+**12. 
+  
+     
     
 
 
