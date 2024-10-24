@@ -1,4 +1,4 @@
-1.How to get the values inside the interface and module file by using the config_db get method.
+1. How to get the values inside the interface and module file by using the config_db get method.
 - So it's difficult to config_db the db get method inside the Interface/Module files So using the below method you can get the config_db values inside the interface files.
 - One important point here is that when you are writing the config_db set method you should set the null or root 
 
