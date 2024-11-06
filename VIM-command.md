@@ -57,7 +57,14 @@ After you, any files then type the command line `w: fileName` in other words `sp
 Just type `vsim -version`, and it will give the Which version of the Questa sim is installed on the terminals  
 For similarly VCS just type `which vcs` it will give the Synopsys tool version.   
 
-**12. 
+**12. What is a terminal command for listing the only directory**  
+ There are many ways of listing directories only, some of them noted in the below  
+* `ls -d */  ` using the ls with -l to print the directories.  
+* `ls -l | grep "^d"` using the ls with -l and grep method will list the directories.   
+
+
+
+ 
   
      
     
